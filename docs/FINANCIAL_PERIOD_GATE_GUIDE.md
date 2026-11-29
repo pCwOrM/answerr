@@ -96,6 +96,8 @@ uvicorn api_server:app --host 0.0.0.0 --port 8000
 
 ## 4. Observed Benchmark Results (`10` Cases)
 
+![Financial Period Gate Benchmark & Telemetry](assets/financial_period_gate_benchmark.png)
+
 The benchmark in [`demos/financial_period_gate_benchmark.py`](../demos/financial_period_gate_benchmark.py) covers read lookups, `9M -> Q3` mismatch traps, `9M - 6M = Q3` and `12M - 9M = Q4` derivations, missing date bounds, non-calendar fiscal ambiguity, and unstructured OOD payloads:
 
 | Mode | Accuracy | CPU-Resolved (`ALLOW`, 0 GPU) | Escalated to GPU (`REVIEW`) | Avg Latency |
