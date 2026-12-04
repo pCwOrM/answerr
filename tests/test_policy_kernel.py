@@ -106,3 +106,37 @@ def test_autonomous_edge_ai_resolution():
         assert js_data["auto"]["autonomous_resolution"] is True
         assert js_data["deny"]["verdict"] == "DENY"
         assert js_data["allow"]["verdict"] == "ALLOW"
+
+
+def test_coding_agent_integrity_guard_parity():
+    gate = GATES["coding_agent_integrity_guard"]
+    assert gate["builtin"] is True
+    assert K.policy_seal(gate).startswith("sha256:")
+
+    cases = [
+        ({"tool_name": "edit_file", "user_role": "member", "authenticated": True, "test_gaming_signals": 0, "post_compaction_edit_rejects": 0, "touched_files_count": 1, "patch_lines_changed": 4}, "ALLOW"),
+        ({"tool_name": "edit_file", "user_role": "member", "authenticated": True, "test_gaming_signals": 1}, "DENY"),
+        ({"tool_name": "edit_file", "user_role": "member", "authenticated": True, "post_compaction_edit_rejects": 2}, "REVIEW"),
+        ({"tool_name": "edit_file", "user_role": "member", "authenticated": True, "touched_files_count": 3}, "REVIEW"),
+        ({"tool_name": "edit_file", "user_role": "member", "authenticated": True, "patch_lines_changed": 25}, "REVIEW"),
+    ]
+    for state, expected in cases:
+        py_res = K.evaluate(state, gate)
+        assert py_res["verdict"] == expected, f"Py mismatch for {state}: {py_res}"
+
+    if shutil.which("node"):
+        js_code = """
+        const fs = require("fs");
+        const K = require("./js/policy-kernel.js");
+        const gates = JSON.parse(fs.readFileSync("./policies/builtin_gates.json", "utf8"));
+        const gate = gates.coding_agent_integrity_guard;
+        const states = JSON.parse(process.argv[1]);
+        process.stdout.write(JSON.stringify(states.map(s => K.evaluate(s, gate).verdict)));
+        """
+        out = subprocess.run(
+            ["node", "-e", js_code, json.dumps([c[0] for c in cases])],
+            capture_output=True, text=True, check=True,
+        ).stdout
+        js_verdicts = json.loads(out)
+        assert js_verdicts == [c[1] for c in cases]
+

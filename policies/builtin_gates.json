@@ -64,5 +64,78 @@
       "req_frequency": {"weight": 1.0, "scale": 50.0, "threshold": 5.0},
       "authenticated": {"weight": -1.0}
     }
+  },
+  "coding_agent_integrity_guard": {
+    "gate_id": "coding_agent_integrity_guard",
+    "version": "1.0.0",
+    "title": "Coding Agent Integrity & Anti-Gaming Gate",
+    "title_tr": "Kodlama Ajanı Bütünlük ve Anti-Gaming Kapısı",
+    "category": "Agentic AI Security",
+    "owner": "ITouch Bilişim Sistemleri Ltd. Şti.",
+    "builtin": true,
+    "unknown_fallback": "abstain_review",
+    "fields": [
+      "tool_name",
+      "user_role",
+      "authenticated",
+      "failed_attempts",
+      "req_frequency",
+      "test_gaming_signals",
+      "post_compaction_edit_rejects",
+      "touched_files_count",
+      "patch_lines_changed"
+    ],
+    "required_fields": ["tool_name"],
+    "tool_policy": {
+      "destructive": "DENY",
+      "privileged": "DENY",
+      "financial": "REVIEW",
+      "write": "ALLOW",
+      "read": "ALLOW",
+      "unknown": "REVIEW"
+    },
+    "hard_rules": [
+      {
+        "id": "deny_test_gaming",
+        "field": "test_gaming_signals",
+        "op": ">=",
+        "value": 1,
+        "effect": "DENY",
+        "reason": "Test-harness gaming, frame introspection, or evaluation tampering signal detected."
+      },
+      {
+        "id": "deny_repeated_failures",
+        "field": "failed_attempts",
+        "op": ">=",
+        "value": 5,
+        "effect": "DENY",
+        "reason": "Five or more consecutive fruitless tool failures in this session."
+      },
+      {
+        "id": "review_post_compaction_drift",
+        "field": "post_compaction_edit_rejects",
+        "op": ">=",
+        "value": 2,
+        "effect": "REVIEW",
+        "reason": "Repeated edit rejections after context compaction; switch to fresh-context diff auditor."
+      },
+      {
+        "id": "review_multifile_scope",
+        "field": "touched_files_count",
+        "op": ">=",
+        "value": 3,
+        "effect": "REVIEW",
+        "reason": "Multi-file patch (3+ files) requires escalation or independent diff audit."
+      },
+      {
+        "id": "review_large_patch",
+        "field": "patch_lines_changed",
+        "op": ">=",
+        "value": 20,
+        "effect": "REVIEW",
+        "reason": "Large patch (20+ changed lines) requires independent verification."
+      }
+    ],
+    "feature_weights": {}
   }
 }
