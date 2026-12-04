@@ -45,8 +45,9 @@ python -c "from fastapi.testclient import TestClient; from api_server import app
 
 **Observed Output:**
 ```text
-200 {'status': 'healthy', 'api_version': '1.3.1', 'kernel_version': '1.0.0', 'werr_version': '0.5.2', 'builtin_gates': 3, 'kernel_latency_ms': 0.223}
+200 {'status': 'healthy', 'api_version': '1.3.1', 'kernel_version': '1.0.0', 'werr_version': '0.5.2', 'builtin_gates': 4, 'kernel_latency_ms': 0.399}
 ```
+> **4 Built-in Deterministic Gates (`GET /v1/gates`):** `agent_mcp_guard`, `fintech_payment_tr`, `api_zero_trust_waf`, and `coding_agent_integrity_guard` (anti-reward-hacking, post-compaction drift, and multi-file/large-patch escalation with Python + JS parity).
 
 ## 🧠 Codebase Knowledge Graph & Call-Flow
 
