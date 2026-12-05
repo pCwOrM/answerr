@@ -11,7 +11,7 @@
 [![WebMCP Başarısı](https://img.shields.io/badge/WebMCP-%25100_Do%C4%9Fruluk-emerald.svg)](tests/)
 
 <p align="center">
-  <b>Üst düzey doğal dil talimatlarını ve kurumsal güvenlik politikalarını (Sistem-2), sıfır-bellekli deterministik WERR prosedürel reflekslerine (Sistem-1) dönüştüren; mikrosaniye altı yürütme hızı ve sıfır halüsinasyon garantisi sunan çift bilişli karar çerçevesi.</b>
+  <b>Üst düzey doğal dil talimatlarını ve kurumsal güvenlik politikalarını (Sistem-2), sabit-depolamalı deterministik WERR prosedürel reflekslerine (Sistem-1) dönüştüren; mikrosaniye altı yürütme hızı ve sıfır halüsinasyon garantisi sunan çift bilişli karar çerçevesi.</b>
 </p>
 
 [Hızlı Başlangıç](#-hızlı-başlangıç-ve-yerel-api) •
@@ -33,7 +33,7 @@ Modern otonom ajanlar ve kurumsal otomasyon iş akışları kritik bir darboğaz
 
 **answerr**, bu sorunu **Çift Bilişli (Dual-Cognition) Bir Boru Hattı** ile çözer:
 1. **Sistem-2 (Bilinçli Politika Derleyicisi):** Üst düzey kullanıcı niyeti, kurumsal güvenlik politikaları ve doğal dil kuralları çözümlenerek sınırlı koordinat değişmezlerine dönüştürülür.
-2. **Sistem-1 (Deterministik WERR Refleksi):** Çalışma zamanı yürütmesi, API kapıları ve durum geçişleri; **WERR** sıfır-bellekli fraktal motoru üzerinden $\le 0.3\,\mu\text{s}$ içinde, sıfır ağırlık ve sıfır VRAM tüketimiyle tamamlanır.
+2. **Sistem-1 (Deterministik WERR Refleksi):** Çalışma zamanı yürütmesi, API kapıları ve durum geçişleri; **WERR** sabit-depolamalı fraktal motoru üzerinden $\le 0.3\,\mu\text{s}$ içinde, sıfır ağırlık ve Sabit-Depolamalı (O(1)) tüketimiyle tamamlanır.
 
 ```
                    Kullanıcı İstemi / Kurumsal Politika
@@ -138,7 +138,7 @@ answerr, üçlü WERR mimarisinin uygulama ve orkestrasyon katmanıdır:
                           ┌─────────────────────────────┐
                           │            WERR             │
                           │    Çekirdek Matematik Motor │
-                          │  Sıfır-Bellekli Sistem-1    │
+                          │  Sabit-Depolamalı Sistem-1    │
                           └──────────────┬──────────────┘
                                          │
                  ┌───────────────────────┴───────────────────────┐
@@ -210,7 +210,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **02** | **Paper 2: OED** | Orbital Error Dynamics, Ephemeral Parameter Resonance & CD4+ Gating (v2) | [**`10.5281/zenodo.22896855`**](https://doi.org/10.5281/zenodo.22896855) | [`10.5281/zenodo.22900465`](https://doi.org/10.5281/zenodo.22900465) | [`arXiv:2609.30115`](https://arxiv.org/abs/2609.30115) • [🤗 HF Paper](https://huggingface.co/papers/2609.30115) *(Verified)* • `TR 2026/016285` | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) |
 | **03** | **Paper 3: WERR Map** | Universal Natural Language Decision Map & Real-Time Edge Triage (v2) | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.22939253`](https://doi.org/10.5281/zenodo.22939253) | [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498) • [🤗 HF Paper](https://huggingface.co/papers/2609.25498) • [🤗 HF Dataset](https://huggingface.co/datasets/pCwOrM/werr_open_decisions) | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/answerr`](https://github.com/pCwOrM/answerr) |
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **05** | **Paper 5: Formal Lean 4** | Zero-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
+| **05** | **Paper 5: Formal Lean 4** | Constant-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
 | **07** | **Paper 7: Black Hole v5** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds & GKP Stabilizers (v5) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.23072120`](https://doi.org/10.5281/zenodo.23072120) | `S(t=1) = 0.00` · `Tr(ρ²) = 1.00` · `R² = 0.9822` · **573× Stress Quench** • **Lean 4 (`10 Theorems`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |

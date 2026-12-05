@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, formal proofs, or empirical datasets in your research, please cite our canonical works below."
 type: software
-title: "answerr: Dual-Cognition Decision Workspace & Zero-Memory WERR Reflex Platform"
+title: "answerr: Dual-Cognition Decision Workspace & Constant-Storage WERR Reflex Platform"
 abstract: "Production cognitive platform combining deliberative System-2 intent compilation with deterministic, sub-millisecond System-1 WERR procedural boundary reflexes."
 authors:
   - family-names: "Dagli"
@@ -41,7 +41,7 @@ identifiers:
 keywords:
   - "procedural boundary dynamics"
   - "polynomial escape dynamics"
-  - "zero-storage neural synthesis"
+  - "constant-storage neural synthesis"
   - "lean4 formal verification"
   - "on-chain ai oracle"
   - "werr"
