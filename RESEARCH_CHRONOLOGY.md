@@ -441,7 +441,7 @@ answerr/
 
 ## 📄 Citation & Academic References
 
-The mathematical foundations and zero-storage procedural weight derivations powering the reflex engine are documented across the twin scientific research repositories:
+The mathematical foundations and constant-storage procedural weight derivations powering the reflex engine are documented across the twin scientific research repositories:
 * **Mathematical Theory:** [`mandelbrot-fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) (Zenodo: [10.5281/zenodo.22867037](https://doi.org/10.5281/zenodo.22867037))
 * **System-1 Reflex Engine:** [`werr`](https://github.com/pCwOrM/werr) (Zenodo: [10.5281/zenodo.22867426](https://doi.org/10.5281/zenodo.22867426))
 
@@ -460,7 +460,7 @@ The mathematical foundations and zero-storage procedural weight derivations powe
 
 @article{dagli2026mandelbrot,
   author  = {Volkan Da{\u{g}}l{\i} and Zerrin Da{\u{g}}l{\i} and Da{\u{g}}han Da{\u{g}}l{\i}},
-  title   = {Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
+  title   = {Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
   journal = {arXiv preprint arXiv:2609.33066 [cs.NE]},
   year    = {2026},
   eprint  = {2609.33066},
@@ -471,7 +471,7 @@ The mathematical foundations and zero-storage procedural weight derivations powe
 }
 
 @article{dagli2026orbital,
-  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Zero-Storage Neural Synthesis},
+  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Constant-Storage Neural Synthesis},
   author        = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal       = {arXiv preprint arXiv:2609.30115 [cs.NE]},
   year          = {2026},
@@ -502,7 +502,7 @@ The mathematical foundations and zero-storage procedural weight derivations powe
   url           = {https://ssrn.com/abstract=7626279}
 }
 @article{dagli2026lean4_oed,
-  title        = {Zero-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
+  title        = {Constant-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
   author       = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal      = {arXiv preprint arXiv:2609.33066 [cs.LG, cs.AI, cs.LO]},
   year         = {2026},
@@ -534,7 +534,7 @@ The mathematical foundations and zero-storage procedural weight derivations powe
 }
 
 @article{dagli2026werrsoma,
-  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Zero-Memory Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
+  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Constant-Storage Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
   author       = {Da{\u{g}}l{\i}, Da{\u{g}}han and Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin},
   journal      = {Zenodo Open Science Archive},
   year         = {2026},
@@ -596,7 +596,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **02** | **Paper 2: OED** | Orbital Error Dynamics, Ephemeral Parameter Resonance & CD4+ Gating (v2) | [**`10.5281/zenodo.22896855`**](https://doi.org/10.5281/zenodo.22896855) | [`10.5281/zenodo.22900465`](https://doi.org/10.5281/zenodo.22900465) | [`arXiv:2609.30115`](https://arxiv.org/abs/2609.30115) • [🤗 HF Paper](https://huggingface.co/papers/2609.30115) *(Verified)* • `TR 2026/016285` | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) |
 | **03** | **Paper 3: WERR Map** | Universal Natural Language Decision Map & Real-Time Edge Triage (v2) | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.22939253`](https://doi.org/10.5281/zenodo.22939253) | [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498) • [🤗 HF Paper](https://huggingface.co/papers/2609.25498) • [🤗 HF Dataset](https://huggingface.co/datasets/pCwOrM/werr_open_decisions) | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/answerr`](https://github.com/pCwOrM/answerr) |
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **05** | **Paper 5: Formal Lean 4** | Zero-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
+| **05** | **Paper 5: Formal Lean 4** | Constant-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
 | **07** | **Paper 7: Black Hole v5** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds & GKP Stabilizers (v5) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.23072120`](https://doi.org/10.5281/zenodo.23072120) | `S(t=1) = 0.00` · `Tr(ρ²) = 1.00` · `R² = 0.9822` · **573× Stress Quench** • **Lean 4 (`10 Theorems`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |
@@ -753,7 +753,7 @@ answerr is an independent, patented open-source mathematical AI research project
 1. **Sistem-2 Müzakereci Zeka (LLM / Bulut Zekası):** Doğal insan diyaloglarını ayrıştırır, operasyonel durum vektörlerini çıkarır, stratejik gerekçelendirme üretir ve üretime hazır kod blokları yazar. Google Gemini 2.5 Flash ve OpenAI uyumlu mimarilerle tam entegredir.
 2. **Sistem-1 Omurilik Refleks Yayı ([werr](https://github.com/pCwOrM/werr)):** Mandelbrot fraktal kaçış dinamiği sınırları ($\partial \mathcal{M}$) üzerinden **$< 0.5$ ms** içinde ve **0-Byte VRAM** ile anlık, güçlü tipli kararlar (`noul`, `choice`, `score`) üretir.
 3. **On-Chain EVM Karar Orakılı ([werracle](https://github.com/pCwOrM/werracle)):** Sistem-1 omurilik reflekslerini tek bir 32-bayt depolama slotunda (~20k gas) akıllı kontratlara genişleterek atomik flash-loan savunması ve dinamik komisyon yönetimi sağlar.
-4. **Biyo-Sentetik Nöromorfik Konnektom ([WerrSoma](https://github.com/Lexovian/WerrSoma)):** Princeton FlyWire tam *Drosophila* tüm-beyin konnektomunu (158.262 biyolojik nöron, 3.99M sinaps) `werr` ile birleştirir. Sub-4ms duyusal-motor uçuş refleks döngüleri, homeostatik biyokoruma ve sıfır VRAM nöromorfik otonomi sağlar ([DOI: 10.5281/zenodo.23072929](https://doi.org/10.5281/zenodo.23072929), Çatı: [10.5281/zenodo.22996625](https://doi.org/10.5281/zenodo.22996625), [Canlı 3D Portal](https://werrsoma.answerr.me/)).
+4. **Biyo-Sentetik Nöromorfik Konnektom ([WerrSoma](https://github.com/Lexovian/WerrSoma)):** Princeton FlyWire tam *Drosophila* tüm-beyin konnektomunu (158.262 biyolojik nöron, 3.99M sinaps) `werr` ile birleştirir. Sub-4ms duyusal-motor uçuş refleks döngüleri, homeostatik biyokoruma ve Sabit-Depolamalı (O(1)) nöromorfik otonomi sağlar ([DOI: 10.5281/zenodo.23072929](https://doi.org/10.5281/zenodo.23072929), Çatı: [10.5281/zenodo.22996625](https://doi.org/10.5281/zenodo.22996625), [Canlı 3D Portal](https://werrsoma.answerr.me/)).
 5. **Prosedürel Fraktal Pedagoji ([WerreduR](https://github.com/jesmaat/WerreduR)):** Sıfır-bellekli Mandelbrot sınır refleksleri ve 1PL Rasch onaylı üretken dengesizlik ile akıllı öğretim sistemlerine ve öğrenci bilişsel iskelelerine güç verir ([DOI: 10.5281/zenodo.23034488](https://doi.org/10.5281/zenodo.23034488), Çatı: [10.5281/zenodo.22999420](https://doi.org/10.5281/zenodo.22999420), Hedef: Q1 AIED Dergisi, TÜRKPATENT Öncelik: TR 2026/016285).
 6. **Gömülü Robotik ve Arduino Uç Karar Çekirdeği ([WERRobotics](https://github.com/pCwOrM/WERRobotics)):** `werr v0.5.1` Sistem-1 omurilik refleksi mimarisini (`WerrCoreEdge.h`) **0 Byte Dinamik Bellek (Heap)** ile doğrudan 8-bit AVR (Arduino Uno ATmega328P, 2 KB SRAM) ve 32-bit mikrodenetleyicilere taşır; milisaniye altı otonom engelden kaçınma, biyonik kinematik ve market yönlendirme kararları üretir.
 
@@ -781,7 +781,7 @@ Rutin bir boolean güvenlik kontrolü veya API yönlendirme kararı için 70B+ p
                        │    0-Byte VRAM • < 0.5 ms Çekirdek İcra  │
                        └────────────────────┬─────────────────────┘
                                             │
-                     Mandelbrot Kaçış Sınır Dinamiği (∂M) Hesaplanır
+                     Karmaşık Kuadratik Sınır Dinamiği (∂M) Hesaplanır
                      - noul: Tipli Mantıksal Karar (ONAY / RET)
                      - choice: Ayrık Rota Ayrımı (Q1 ~ Q4)
                      - score: Sürekli Önem ve Öncelik Derecesi
@@ -892,7 +892,7 @@ Buradaki ikiz **`rr`**, kaotik faz uzayındaki **periyot-ikiye-katlanma çatalla
 * **Çözülen Görev:** **49 / 49 (%100.0)**
 * **Medyan Karar Gecikmesi:** **3.35 ms** (Jev + Mercury 2.5'in 3,200 ms süresinden ~955 kat, GPT-6 Astra'dan ~2,500 kat daha hızlı)
 * **Model Maliyeti:** **$0.0000** (GPT-6 Astra için $0.1230, Claude 3.7 Sonnet için $0.1850)
-* **Bellek / VRAM:** **0 Byte** (Doğrudan yordamsal Mandelbrot kaçış dinamiği)
+* **Bellek / VRAM:** **0 Byte** (Doğrudan yordamsal karmaşık kuadratik sınır dinamiği)
 * **Hava Yalıtımı ve Gizlilik:** **%100 Yerel / Sıfır Bulut Veri Sızıntısı**
 * **Resmî GitHub Başvurusu:** [nekuda-ai/WindTunnel#25](https://github.com/nekuda-ai/WindTunnel/issues/25)
 
@@ -919,7 +919,7 @@ Matt Mastracci'nin [mmastrac/jevenator2](https://github.com/mmastrac/jevenator2)
 
 ---
 
-## 🌐 Canlı Üretim REST API'si (Sıfır VRAM Refleksi)
+## 🌐 Canlı Üretim REST API'si (Sabit-Depolamalı (O(1)) Refleksi)
 
 answerr, üretim altyapısında barındırılan yüksek verimli ve mikrosaniye gecikmeli bir REST API sunar:
 * **API Temel URL:** `https://api.answerr.me`
@@ -1101,7 +1101,7 @@ answerr/
 
 ## 📄 Akademik Atıf ve İkiz Araştırma Depoları
 
-0-Byte VRAM Mandelbrot omurilik refleks karar motorunun matematiksel temelleri ve sıfır-depolamalı ağırlık türetimleri iki bilimsel kardeş depoda belgelenmiştir:
+0-Byte VRAM Mandelbrot omurilik refleks karar motorunun matematiksel temelleri ve sabit-depolamalı ağırlık türetimleri iki bilimsel kardeş depoda belgelenmiştir:
 * **Matematiksel Teori:** [`mandelbrot-fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) (Zenodo: [10.5281/zenodo.22867037](https://doi.org/10.5281/zenodo.22867037))
 * **Sistem-1 Refleks Motoru:** [`werr`](https://github.com/pCwOrM/werr) (Zenodo: [10.5281/zenodo.22867426](https://doi.org/10.5281/zenodo.22867426))
 
@@ -1120,7 +1120,7 @@ answerr/
 
 @article{dagli2026mandelbrot,
   author  = {Volkan Da{\u{g}}l{\i} and Zerrin Da{\u{g}}l{\i} and Da{\u{g}}han Da{\u{g}}l{\i}},
-  title   = {Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
+  title   = {Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
   journal = {arXiv preprint arXiv:2609.33066 [cs.NE]},
   year    = {2026},
   eprint  = {2609.33066},
@@ -1131,7 +1131,7 @@ answerr/
 }
 
 @article{dagli2026orbital,
-  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Zero-Storage Neural Synthesis},
+  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Constant-Storage Neural Synthesis},
   author        = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal       = {arXiv preprint arXiv:2609.30115 [cs.NE]},
   year          = {2026},
@@ -1162,7 +1162,7 @@ answerr/
   url           = {https://ssrn.com/abstract=7626279}
 }
 @article{dagli2026lean4_oed,
-  title        = {Zero-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
+  title        = {Constant-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
   author       = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal      = {arXiv preprint arXiv:2609.33066 [cs.LG, cs.AI, cs.LO]},
   year         = {2026},
@@ -1194,7 +1194,7 @@ answerr/
 }
 
 @article{dagli2026werrsoma,
-  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Zero-Memory Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
+  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Constant-Storage Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
   author       = {Da{\u{g}}l{\i}, Da{\u{g}}han and Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin},
   journal      = {Zenodo Open Science Archive},
   year         = {2026},

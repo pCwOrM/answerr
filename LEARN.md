@@ -2,7 +2,7 @@
 
 Welcome to **A.N.S.W.E.R.R.** (Adaptive Neuro-Symbolic Wave Error Reflex Runtime)!
 
-This guide helps students, researchers, and developers understand how to bridge high-latency deliberative language models with ultra-fast, zero-memory reflex decision loops.
+This guide helps students, researchers, and developers understand how to bridge high-latency deliberative language models with ultra-fast, constant-storage reflex decision loops.
 
 ---
 
@@ -22,7 +22,7 @@ Large Language Models (LLMs) excel at deliberative reasoning, linguistic synthes
                 +------------------+------------------+
                 |                                     |
        [System 1: Fast Reflex]              [System 2: Slow Thinking]
-     Zero-Memory Fractal Decision               Deliberative LLM
+     Constant-Storage Fractal Decision               Deliberative LLM
        Latency: Sub-Millisecond               Latency: Hundreds of ms
                 |                                     |
                 v                                     v
