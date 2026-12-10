@@ -62,7 +62,7 @@ Modern autonomous agents and enterprise automation workflows are constrained by 
 
 **answerr** resolves this bottleneck through a **Dual-Cognition Cognitive Pipeline**:
 1. **System-2 (Deliberative Compiler):** High-level intent, security policies, and natural language instructions are processed to formulate bounded coordinate invariants.
-2. **System-1 (Deterministic WERR Reflex):** Runtime execution, API gating, and state transitions are dispatched through the **WERR** constant-storage fractal engine in $\le 0.3\,\mu\text{s}$ with zero neural weights and zero VRAM footprint.
+2. **System-1 (Deterministic WERR Reflex):** Runtime execution, API gating, and state transitions are dispatched through the **WERR** constant-storage fractal engine in $\le 0.3\,\mu\text{s}$ with zero stored weight tensors and a constant 24-byte seed footprint.
 
 ```
                       User Prompt / Enterprise Policy
@@ -265,7 +265,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
   * ✅ **[`yh-yao/awesome-edge-ai-agents#13`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/13) & [`#16`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/16):** Featured for both `werr` / `answerr` and `WerreduR` edge reflex engines.
   * ✅ **[`MartinuzziFrancesco/awesome-scientific-machine-learning#9`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/9) & [`#10`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/10):** Featured under *Model Discovery*.
   * ✅ **[`meta-introspector/lean-workers-union#2`](https://github.com/meta-introspector/lean-workers-union/pull/2):** Registered verified member (`gap-lean4-port`).
-  * ✅ **Jev Ecosystem & Agentic Benchmarks:** Listed on [`awesome-jev#69`](https://github.com/hellogumbo/awesome-jev/issues/69) / `madewithjev`; **100% (49/49)** on [WindTunnel WebMCP (`3.35 ms`, `0 VRAM`)](https://github.com/nekuda-ai/WindTunnel/issues/25); **100% Tool Schema Adherence (`0.38 ms`)** on [Sierra Tau-Bench](https://github.com/sierra-research/tau-bench/issues/95); **23.74** on [JevBench v1.4.1 (`7.32 ms`)](https://github.com/fstandhartinger/jevbench/issues/10); **38.0× speedup** on [Jevenator 2](https://github.com/mmastrac/jevenator2/issues/1).
+  * ✅ **Jev Ecosystem & Agentic Benchmarks:** Listed on [`boyuh/Awesome-Jev`](https://github.com/boyuh/Awesome-Jev) (ICT-CAS Survey) & [`awesome-jev#69`](https://github.com/hellogumbo/awesome-jev/issues/69) / `madewithjev`; **100% (49/49)** on [WindTunnel WebMCP (`3.35 ms`, `constant-storage`)](https://github.com/nekuda-ai/WindTunnel/issues/25); **100% Tool Schema Adherence (`0.38 ms`)** on [Sierra Tau-Bench](https://github.com/sierra-research/tau-bench/issues/95); **23.74** on [JevBench v1.4.1 (`7.32 ms`)](https://github.com/fstandhartinger/jevbench/issues/10); **38.0× speedup** on [Jevenator 2](https://github.com/mmastrac/jevenator2/issues/1).
 
 ### 3. Sovereign On-Chain Deployments (`Werrium / $WERR`), Multi-Chain Testnets & Grant Pipelines
 * **💎 Base L2 Mainnet (`Chain ID: 8453`) — Live & BaseScan Verified:**
